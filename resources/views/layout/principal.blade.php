@@ -9,6 +9,13 @@
 </head>
 <body>
     <div id="conteudo">
+        <header>
+            <nav>
+                <a href="{{ url('/') }}">Home</a>&nbsp;|&nbsp;
+                <a href="{{ url('sobre') }}">Sobre</a>&nbsp;|&nbsp;
+                <a href="{{ url('contato') }}">Contato</a>
+            </nav>
+        </header>
         @yield('content')
     </div>
 </body>
